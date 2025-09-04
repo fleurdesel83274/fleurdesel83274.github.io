@@ -1,0 +1,90 @@
+/* Style général */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f9ff;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+}
+
+/* Sections */
+main {
+  padding: 2rem;
+}
+section {
+  margin-bottom: 2rem;
+}
+h2 {
+  color: #023e8a;
+  border-bottom: 2px solid #0077b6;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* Calendrier */
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin-top: 1rem;
+}
+.day {
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  background: #e9ecef;
+}
+.day.available {
+  background: #90ee90;
+}
+.day.reserved {
+  background: #ff6961;
+  color: white;
+}
+.day.today {
+  border: 2px solid #0077b6;
+  font-weight: bold;
+}
+
+/* Légende */
+.legend {
+  margin-top: 1rem;
+}
+.legend span {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+  vertical-align: middle;
+  border-radius: 3px;
+}
+.legend .available {
+  background: #90ee90;
+}
+.legend .reserved {
+  background: #ff6961;
+}
+
+/* Footer */
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
